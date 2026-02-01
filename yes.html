@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You Said Yes ❤️</title>
+<style>
+body{
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+  height:100vh;
+  margin:0;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-align:center;
+}
+.box{
+  background:rgba(255,255,255,.15);
+  padding:30px;
+  border-radius:20px;
+}
+.heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:24px;
+  animation:float 6s linear infinite;
+}
+@keyframes float{
+  from{transform:translateY(0);opacity:1;}
+  to{transform:translateY(-110vh);opacity:0;}
+}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Yaaay!!! 💃❤️</h1>
+<p>
+You just made my heart melt 🥰<br><br>
+Thank you for being my Valentine 🌹<br>
+I promise love, laughter & sweet moments 😘
+</p>
+</div>
+
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+for(let i=0;i<25;i++){
+  const h=document.createElement('div');
+  h.className='heart';
+  h.innerHTML='❤️';
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=(Math.random()*3+3)+'s';
+  document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
